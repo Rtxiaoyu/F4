@@ -1,0 +1,23 @@
+# 数据与中间产物
+data/*.csv
+*.csv
+!results/submission.csv
+*.parquet
+*.npy
+*.pkl
+
+# 缓存与临时
+cache/
+artifacts/
+output/
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+.vscode/
+.workbuddy/
+
+# 系统
+.DS_Store
+Thumbs.db
